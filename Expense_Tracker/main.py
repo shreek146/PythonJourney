@@ -1,8 +1,8 @@
-ExpenseName = str(input("Enter the name of expense: "))
-ExpenseAmount = float(input("Enter the amount of expense: "))
-ExpenseCategory = str(input("Enter the category of expense: "))
+ExpenseName = (input("Enter the name of expense: "))   #By default the input is stored as a string
+ExpenseAmount = float(input("Enter the amount of expense: "))  #takes floating(numbers as input) input strictly
+ExpenseCategory = (input("Enter the category of expense: "))
 
-print("\n--Expense Summary--")
-print(f"Expense Name: {ExpenseName}")
-print(f"Expense Amount: rs {ExpenseAmount:.2f}")
-print(f"Expense Category: {ExpenseCategory}")
+print("\n--Expense Summary--") #\n known as the escape character, This is an Headline of output
+print(f"Expense Name: {ExpenseName}")  #'f' allows to use variables inside the print statement
+print(f"Expense Amount: rs {ExpenseAmount:.2f}") #'2f'used to forma the floating value to 2 digits
+print(f"Expense Category: {ExpenseCategory}") 
